@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Book Details</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/components.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <h1>Book Review Website</h1>
+        <nav class="main-nav">
+            <a href="books.html">Home</a>
+            <a href="register.html">Register</a>
+        </nav>
+    </header>
+
+    <main class="container">
+        <p><a href="books.html" class="btn btn-secondary">&larr; Back to Catalog</a></p>
+
+        <section class="card">
+            <h2>Book Title</h2>
+            <p class="author-name">Author Name</p>
+            <span class="rating-badge">Average Rating</span>
+            <p>Book Summary</p>
+        </section>
+
+        <section class="card">
+            <h2>Reader Reviews</h2>
+            <div class="review-item">
+                <h3>Reviewer Name</h3>
+                <span class="rating-badge">Rating</span>
+                <p>Review Feedback</p>
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>Write Your Review</h2>
+            <form>
+                <div class="form-group">
+                    <label for="reviewer-name">Your Name:</label>
+                    <input type="text" id="reviewer-name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="review-rating">Rating:</label>
+                    <select id="review-rating" required>
+                        <option value="">Select Rating</option>
+                        <option>1</option>
+                        <option>2</option>
+                        <option>3</option>
+                        <option>4</option>
+                        <option>5</option>
+                    </select>
+                </div>
+
+                <div class="form-group">
+                    <label for="review-title">Review Title:</label>
+                    <input type="text" id="review-title" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="review-feedback">Your Feedback:</label>
+                    <textarea id="review-feedback" required></textarea>
+                </div>
+
+                <button type="submit" class="btn">Submit Review</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; 2026 Book Review Website. All rights reserved.</p>
+    </footer>
+
+</body>
+</html>
