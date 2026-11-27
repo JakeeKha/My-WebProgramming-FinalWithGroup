@@ -2,29 +2,51 @@
    1. Mobile Screens (< 600px)
    ========================================================= */
 @media (max-width: 599px) {
+    /* --- Previous Mobile CSS --- */
+    
     .site-header {
         padding: 0.85rem 1rem;
     }
 
     .header-inner {
-        flex-direction: column;
-        align-items: stretch;
-        text-align: center;
+        flex-direction: row; /* Keep logo and button on same line */
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap; /* Allow nav to wrap below */
     }
 
     .brand-logo {
-        justify-content: center;
+        justify-content: flex-start;
     }
 
+    /* Mobile Menu Toggle Display */
+    .menu-toggle {
+        display: block;
+    }
+
+    /* Hide the nav by default on mobile */
     .main-nav {
+        display: none;
         width: 100%;
-        justify-content: center;
+        flex-direction: column;
+        align-items: stretch;
+        margin-top: 1rem;
+        padding-top: 1rem;
+        border-top: 1px solid rgba(255, 255, 255, 0.2);
+    }
+
+    /* Show nav when JS adds the is-open class */
+    .main-nav.is-open {
+        display: flex;
     }
 
     .main-nav a {
-        flex: 1 1 0;
+        width: 100%;
+        text-align: center;
+        justify-content: center;
     }
 
+    /* --- Rest of the previous Mobile CSS remains --- */
     .hero-banner {
         padding: 2rem 1rem 3rem;
     }
@@ -56,71 +78,5 @@
     .search-form .btn,
     .page-actions .btn {
         width: 100%;
-    }
-}
-
-/* =========================================================
-   2. Tablet Screens (600px – 1023px)
-   ========================================================= */
-@media (min-width: 600px) and (max-width: 1023px) {
-    .container {
-        margin: 1.75rem auto;
-        padding: 0 1.5rem;
-    }
-
-    .book-grid {
-        grid-template-columns: repeat(2, 1fr);
-    }
-
-    .book-hero-card {
-        flex-direction: row;
-        align-items: stretch;
-    }
-
-    .book-cover-large {
-        width: 13rem;
-        flex-shrink: 0;
-    }
-
-    .search-form .btn {
-        flex: 0 0 auto;
-    }
-}
-
-/* =========================================================
-   3. Desktop Screens (>= 1024px)
-   ========================================================= */
-@media (min-width: 1024px) {
-    .site-header {
-        padding: 1rem 2rem;
-    }
-
-    .container {
-        margin: 2rem auto;
-        padding: 0 2rem;
-    }
-
-    .book-grid {
-        grid-template-columns: repeat(3, 1fr);
-        gap: 1.65rem;
-    }
-
-    .book-hero-card {
-        flex-direction: row;
-        align-items: stretch;
-    }
-
-    .book-cover-large {
-        width: 13.5rem;
-        flex-shrink: 0;
-    }
-
-    .details-layout {
-        grid-template-columns: 1.45fr 1fr;
-        gap: 2rem;
-    }
-
-    .details-primary .card:last-child {
-        margin-bottom: 0;
     }
 }
