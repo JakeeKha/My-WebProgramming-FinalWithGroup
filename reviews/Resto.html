@@ -5,6 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Restaurant Review Page</title>
   <link rel="stylesheet" href="restomain.css">
+  <script src="resto-interactions.js" defer></script>
 </head>
 <body>
   <header>
@@ -15,33 +16,66 @@
       <a href="#">Books</a>
       <a href="#">Games</a>
     </nav>
+    <p></p>
   </header>
 
   <main>
+    <div class="page-search">
+      <label for="restaurant-search">Search restaurants</label>
+      <input id="restaurant-search" type="search" placeholder="Search restaurants">
+    </div>
     <section class="restaurant-list">
       <article class="restaurant-card">
         <h2>Restaurant name</h2>
-        <p><strong>Location:</strong> City, State</p>
+        <p><strong>Location:</strong> City, Province</p>
         <p><strong>Comment:</strong> Your review goes here.</p>
         <p class="restaurant-rating"><strong>Rating:</strong> ☆☆☆☆☆</p>
+        <form>
+          <label for="restaurant-picture-1">Add a picture:</label>
+          <input id="restaurant-picture-1" name="picture" type="file" accept="image/*">
+          <label for="restaurant-comment-1">Add a comment:</label>
+          <textarea id="restaurant-comment-1" name="comment" rows="3" placeholder="Share your thoughts"></textarea>
+          <button type="submit">Post</button>
+        </form>
       </article>
       <article class="restaurant-card">
         <h2>Restaurant name</h2>
-        <p><strong>Location:</strong> City, State</p>
+        <p><strong>Location:</strong> City, Province</p>
         <p><strong>Comment:</strong> Your review goes here.</p>
         <p class="restaurant-rating"><strong>Rating:</strong> ☆☆☆☆☆</p>
+        <form>
+          <label for="restaurant-picture-2">Add a picture:</label>
+          <input id="restaurant-picture-2" name="picture" type="file" accept="image/*">
+          <label for="restaurant-comment-2">Add a comment:</label>
+          <textarea id="restaurant-comment-2" name="comment" rows="3" placeholder="Share your thoughts"></textarea>
+          <button type="submit">Post</button>
+        </form>
       </article>
       <article class="restaurant-card">
         <h2>Restaurant name</h2>
-        <p><strong>Location:</strong> City, State</p>
+        <p><strong>Location:</strong> City, Province</p>
         <p><strong>Comment:</strong> Your review goes here.</p>
         <p class="restaurant-rating"><strong>Rating:</strong> ☆☆☆☆☆</p>
+        <form>
+          <label for="restaurant-picture-3">Add a picture:</label>
+          <input id="restaurant-picture-3" name="picture" type="file" accept="image/*">
+          <label for="restaurant-comment-3">Add a comment:</label>
+          <textarea id="restaurant-comment-3" name="comment" rows="3" placeholder="Share your thoughts"></textarea>
+          <button type="submit">Post</button>
+        </form>
       </article>
       <article class="restaurant-card">
         <h2>Restaurant name</h2>
-        <p><strong>Location:</strong> City, State</p>
+        <p><strong>Location:</strong> City, Province</p>
         <p><strong>Comment:</strong> Your review goes here.</p>
         <p class="restaurant-rating"><strong>Rating:</strong> ☆☆☆☆☆</p>
+        <form>
+          <label for="restaurant-picture-4">Add a picture:</label>
+          <input id="restaurant-picture-4" name="picture" type="file" accept="image/*">
+          <label for="restaurant-comment-4">Add a comment:</label>
+          <textarea id="restaurant-comment-4" name="comment" rows="3" placeholder="Share your thoughts"></textarea>
+          <button type="submit">Post</button>
+        </form>
       </article>
     </section>
   </main> 
