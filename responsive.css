@@ -1,0 +1,82 @@
+/* =========================================================
+   1. Mobile Screens (< 600px)
+   ========================================================= */
+@media (max-width: 599px) {
+    /* --- Previous Mobile CSS --- */
+    
+    .site-header {
+        padding: 0.85rem 1rem;
+    }
+
+    .header-inner {
+        flex-direction: row; /* Keep logo and button on same line */
+        justify-content: space-between;
+        align-items: center;
+        flex-wrap: wrap; /* Allow nav to wrap below */
+    }
+
+    .brand-logo {
+        justify-content: flex-start;
+    }
+
+    /* Mobile Menu Toggle Display */
+    .menu-toggle {
+        display: block;
+    }
+
+    /* Hide the nav by default on mobile */
+    .main-nav {
+        display: none;
+        width: 100%;
+        flex-direction: column;
+        align-items: stretch;
+        margin-top: 1rem;
+        padding-top: 1rem;
+        border-top: 1px solid rgba(255, 255, 255, 0.2);
+    }
+
+    /* Show nav when JS adds the is-open class */
+    .main-nav.is-open {
+        display: flex;
+    }
+
+    .main-nav a {
+        width: 100%;
+        text-align: center;
+        justify-content: center;
+    }
+
+    /* --- Rest of the previous Mobile CSS remains --- */
+    .hero-banner {
+        padding: 2rem 1rem 3rem;
+    }
+
+    .container {
+        margin: 1.25rem auto;
+        padding: 0 0.9rem;
+    }
+
+    .card {
+        padding: 1.15rem;
+        margin-bottom: 1.15rem;
+    }
+
+    .book-card {
+        padding: 0;
+    }
+
+    .search-form {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .search-form .form-group {
+        flex: 1 1 auto;
+        width: 100%;
+    }
+
+    .search-form .btn,
+    .page-actions .btn {
+        width: 100%;
+    }
+}

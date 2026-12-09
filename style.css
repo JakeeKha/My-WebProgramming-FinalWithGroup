@@ -1,0 +1,96 @@
+:root {
+    /* Rich Editorial Literary Palette */
+    --primary-color: #1b4332;       /* Deep Forest Emerald */
+    --primary-hover: #122e22;       /* Darker Forest */
+    --primary-light: #e8f3ee;       /* Soft Sage Tint */
+    --accent-color: #c86d2d;        /* Warm Terracotta / Copper */
+    --accent-hover: #a8561e;        /* Rich Rust */
+    --gold-bg: #fef3c7;             /* Warm Amber Star Badge */
+    --gold-text: #92400e;           /* Deep Amber Text */
+
+    --text-color: #1f2421;          /* Charcoal Ink */
+    --muted-text: #525b56;          /* Warm Slate */
+    --bg-color: #f7f3eb;            /* Warm Cream Parchment */
+    --card-bg: #fffdf9;             /* Crisp Ivory Paper */
+    --border-color: #e4ddd0;        /* Warm Sand Border */
+
+    --font-sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif;
+    --font-serif: Georgia, "Times New Roman", serif;
+
+    --radius-sm: 0.45rem;
+    --radius-md: 0.85rem;
+    --radius-lg: 1.15rem;
+
+    --shadow-sm: 0 2px 6px rgba(27, 67, 50, 0.06);
+    --shadow-md: 0 10px 25px rgba(27, 67, 50, 0.11);
+    --touch-target: 2.75rem;        /* 44px minimum touch target */
+}
+
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+html {
+    font-size: 100%;
+    overflow-x: hidden;
+}
+
+body {
+    font-family: var(--font-sans);
+    color: var(--text-color);
+    background-color: var(--bg-color);
+    line-height: 1.6;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    overflow-x: hidden;
+}
+
+img,
+picture,
+svg {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+a {
+    color: var(--primary-color);
+    text-decoration: none;
+    transition: color 0.2s ease, background-color 0.2s ease;
+}
+
+a:hover,
+a:focus {
+    color: var(--accent-color);
+    outline: none;
+}
+
+h1, h2, h3, h4 {
+    font-family: var(--font-serif);
+    color: var(--text-color);
+    margin-bottom: 0.65rem;
+    line-height: 1.25;
+    overflow-wrap: break-word;
+}
+
+h1 {
+    font-size: clamp(1.35rem, 2.5vw, 1.75rem);
+}
+
+h2 {
+    font-size: clamp(1.25rem, 2.2vw, 1.65rem);
+}
+
+h3 {
+    font-size: clamp(1.05rem, 1.5vw, 1.25rem);
+}
+
+p {
+    margin-bottom: 0.75rem;
+    overflow-wrap: break-word;
+}

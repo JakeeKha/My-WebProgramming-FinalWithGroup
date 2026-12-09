@@ -1,0 +1,185 @@
+/* Sticky Top Header with Deep Emerald Branding */
+.site-header {
+    background-color: var(--primary-color);
+    color: #ffffff;
+    border-bottom: 3px solid var(--accent-color);
+    padding: 0.85rem 1.25rem;
+    width: 100%;
+}
+
+.header-inner {
+    width: 100%;
+    max-width: 74rem;
+    margin: 0 auto;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.75rem 1.5rem;
+}
+
+.brand-logo {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    font-family: var(--font-serif);
+    font-size: clamp(1.35rem, 2.5vw, 1.65rem);
+    font-weight: 700;
+    color: #ffffff;
+    min-height: var(--touch-target);
+}
+
+.brand-logo:hover,
+.brand-logo:focus {
+    color: #fde68a;
+    text-decoration: none;
+}
+
+.main-nav {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 0.65rem;
+}
+
+.main-nav a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: var(--touch-target);
+    min-width: var(--touch-target);
+    color: #e8f3ee;
+    font-weight: 600;
+    padding: 0.5rem 1.1rem;
+    border-radius: var(--radius-sm);
+    border: 1px solid transparent;
+}
+
+.main-nav a:hover,
+.main-nav a:focus {
+    background-color: rgba(255, 255, 255, 0.14);
+    color: #ffffff;
+    text-decoration: none;
+}
+
+.main-nav a.active {
+    background-color: var(--accent-color);
+    color: #ffffff;
+}
+
+/* Warm Editorial Hero Banner */
+.hero-banner {
+    background: linear-gradient(135deg, #1b4332 0%, #2d6a4f 60%, #40916c 100%);
+    color: #ffffff;
+    padding: 2.5rem 1.25rem 3.5rem;
+    text-align: center;
+}
+
+.hero-inner {
+    max-width: 46rem;
+    margin: 0 auto;
+}
+
+.hero-eyebrow {
+    display: inline-block;
+    background-color: rgba(255, 255, 255, 0.16);
+    color: #fde68a;
+    font-size: 0.8rem;
+    font-weight: 700;
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    padding: 0.3rem 0.85rem;
+    border-radius: 999px;
+    margin-bottom: 0.85rem;
+}
+
+.hero-banner h2 {
+    color: #ffffff;
+    font-size: clamp(1.6rem, 3.5vw, 2.35rem);
+    margin-bottom: 0.75rem;
+}
+
+.hero-banner p {
+    color: #e8f3ee;
+    font-size: clamp(0.95rem, 1.8vw, 1.1rem);
+    margin-bottom: 0;
+}
+
+/* Main Content Container */
+.container {
+    width: 100%;
+    max-width: 74rem;
+    margin: 1.75rem auto;
+    padding: 0 1.25rem;
+    flex: 1;
+}
+
+/* Pull Search Card Slightly Over Hero */
+.hero-banner + .container {
+    margin-top: -2.25rem;
+}
+
+.section-heading {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    margin-bottom: 1rem;
+}
+
+.section-heading h2 {
+    margin-bottom: 0;
+}
+
+.book-count {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--muted-text);
+}
+
+.page-actions {
+    margin-bottom: 1.25rem;
+}
+
+/* CSS Grid for Book Catalog */
+.book-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(min(100%, 18.5rem), 1fr));
+    gap: 1.5rem;
+}
+
+/* CSS Grid for Book Details Page */
+.details-layout {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: 1.5rem;
+    align-items: start;
+}
+
+/* Flexbox for Search Form */
+.search-form {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 1rem;
+    align-items: flex-end;
+}
+
+.search-form .form-group {
+    flex: 1 1 14rem;
+    margin-bottom: 0;
+}
+
+/* Footer */
+.site-footer {
+    background-color: var(--primary-color);
+    color: #d8e8e0;
+    text-align: center;
+    padding: 1.5rem 1.25rem;
+    margin-top: 2.5rem;
+    font-size: 0.92rem;
+}
+
+.site-footer p {
+    margin-bottom: 0;
+}

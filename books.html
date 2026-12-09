@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Book Haven — Curated Book Catalog</title>
+    <link rel="stylesheet" href="css/style.css">
+    <link rel="stylesheet" href="css/layout.css">
+    <link rel="stylesheet" href="css/components.css">
+    <link rel="stylesheet" href="css/responsive.css">
+</head>
+<body>
+
+    <header class="site-header">
+        <div class="header-inner">
+            <a href="books.html" class="brand-logo">
+                <span class="brand-icon" aria-hidden="true">&#128214;</span>
+                <span>Book Haven</span>
+            </a>
+            <nav class="main-nav" aria-label="Main Navigation">
+                <a href="books.html" class="active">Catalog</a>
+                <a href="register.html">Join Club</a>
+            </nav>
+        </div>
+    </header>
+
+    <section class="hero-banner">
+        <div class="hero-inner">
+            <span class="hero-eyebrow">Community Reading Room</span>
+            <h2>Discover Stories Worth Remembering</h2>
+            <p>Browse curated reads, explore honest community ratings, and share your own literary reflections.</p>
+        </div>
+    </section>
+
+    <main class="container">
+        <section class="card search-panel">
+            <form class="search-form">
+                <div class="form-group">
+                    <label for="search-input">Search by title or author</label>
+                    <input type="text" id="search-input" placeholder="e.g., Dune, Matt Haig, Fantasy...">
+                </div>
+
+                <div class="form-group">
+                    <label for="category-select">Category</label>
+                    <select id="category-select">
+                        <option>All Genres</option>
+                        <option>Fiction</option>
+                        <option>Fantasy</option>
+                        <option>Sci-Fi</option>
+                        <option>Non-Fiction</option>
+                    </select>
+                </div>
+
+                <button type="submit" class="btn btn-primary">Find Books</button>
+            </form>
+        </section>
+
+        <section class="catalog-section">
+            <div class="section-heading">
+                <h2>Featured Book Catalog</h2>
+                <span class="book-count">Showing 6 curated titles</span>
+            </div>
+
+            <div class="book-grid">
+                <!-- Book 1 -->
+                <div class="book-card-wrapper">
+                    <article class="card book-card">
+                        <div class="book-cover cover-emerald">
+                            <span class="cover-genre">Fiction</span>
+                            <strong class="cover-title">The Midnight Library</strong>
+                            <span class="cover-author">Matt Haig</span>
+                        </div>
+                        <div class="book-card-content">
+                            <div class="book-meta-top">
+                                <span class="category-tag">Fiction</span>
+                                <span class="rating-pill">&#9733; 4.8</span>
+                            </div>
+                            <h3>The Midnight Library</h3>
+                            <p class="author-name">by Matt Haig</p>
+                            <p class="book-excerpt">Between life and death there is a library where every book offers a chance to try another life.</p>
+                            <div class="book-card-footer">
+                                <a href="books_details.html" class="btn btn-primary">View Reviews (128)</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- Book 2 -->
+                <div class="book-card-wrapper">
+                    <article class="card book-card">
+                        <div class="book-cover cover-amber">
+                            <span class="cover-genre">Fantasy</span>
+                            <strong class="cover-title">The Name of the Wind</strong>
+                            <span class="cover-author">Patrick Rothfuss</span>
+                        </div>
+                        <div class="book-card-content">
+                            <div class="book-meta-top">
+                                <span class="category-tag">Fantasy</span>
+                                <span class="rating-pill">&#9733; 4.9</span>
+                            </div>
+                            <h3>The Name of the Wind</h3>
+                            <p class="author-name">by Patrick Rothfuss</p>
+                            <p class="book-excerpt">The riveting first-person tale of Kvothe, a magically gifted young man who becomes a legend.</p>
+                            <div class="book-card-footer">
+                                <a href="books_details.html" class="btn btn-primary">View Reviews (214)</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- Book 3 -->
+                <div class="book-card-wrapper">
+                    <article class="card book-card">
+                        <div class="book-cover cover-terracotta">
+                            <span class="cover-genre">Sci-Fi</span>
+                            <strong class="cover-title">Project Hail Mary</strong>
+                            <span class="cover-author">Andy Weir</span>
+                        </div>
+                        <div class="book-card-content">
+                            <div class="book-meta-top">
+                                <span class="category-tag">Sci-Fi</span>
+                                <span class="rating-pill">&#9733; 4.9</span>
+                            </div>
+                            <h3>Project Hail Mary</h3>
+                            <p class="author-name">by Andy Weir</p>
+                            <p class="book-excerpt">A lone astronaut wakes up light-years from Earth with amnesia and an interstellar mission to save humanity.</p>
+                            <div class="book-card-footer">
+                                <a href="books_details.html" class="btn btn-primary">View Reviews (189)</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- Book 4 -->
+                <div class="book-card-wrapper">
+                    <article class="card book-card">
+                        <div class="book-cover cover-plum">
+                            <span class="cover-genre">Fiction</span>
+                            <strong class="cover-title">The Shadow of the Wind</strong>
+                            <span class="cover-author">Carlos Ruiz Zaf&oacute;n</span>
+                        </div>
+                        <div class="book-card-content">
+                            <div class="book-meta-top">
+                                <span class="category-tag">Fiction</span>
+                                <span class="rating-pill">&#9733; 4.7</span>
+                            </div>
+                            <h3>The Shadow of the Wind</h3>
+                            <p class="author-name">by Carlos Ruiz Zaf&oacute;n</p>
+                            <p class="book-excerpt">In 1945 Barcelona, a young boy discovers a mysterious book that draws him into a labyrinth of secrets.</p>
+                            <div class="book-card-footer">
+                                <a href="books_details.html" class="btn btn-primary">View Reviews (96)</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- Book 5 -->
+                <div class="book-card-wrapper">
+                    <article class="card book-card">
+                        <div class="book-cover cover-navy">
+                            <span class="cover-genre">Non-Fiction</span>
+                            <strong class="cover-title">Atomic Habits</strong>
+                            <span class="cover-author">James Clear</span>
+                        </div>
+                        <div class="book-card-content">
+                            <div class="book-meta-top">
+                                <span class="category-tag">Non-Fiction</span>
+                                <span class="rating-pill">&#9733; 4.8</span>
+                            </div>
+                            <h3>Atomic Habits</h3>
+                            <p class="author-name">by James Clear</p>
+                            <p class="book-excerpt">An actionable framework for compounding tiny daily improvements into remarkable long-term results.</p>
+                            <div class="book-card-footer">
+                                <a href="books_details.html" class="btn btn-primary">View Reviews (310)</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+
+                <!-- Book 6 -->
+                <div class="book-card-wrapper">
+                    <article class="card book-card">
+                        <div class="book-cover cover-sage">
+                            <span class="cover-genre">Fantasy</span>
+                            <strong class="cover-title">Circe</strong>
+                            <span class="cover-author">Madeline Miller</span>
+                        </div>
+                        <div class="book-card-content">
+                            <div class="book-meta-top">
+                                <span class="category-tag">Fantasy</span>
+                                <span class="rating-pill">&#9733; 4.6</span>
+                            </div>
+                            <h3>Circe</h3>
+                            <p class="author-name">by Madeline Miller</p>
+                            <p class="book-excerpt">Banished to a deserted island, the daughter of Helios hones her witchcraft and crosses paths with mortals and gods.</p>
+                            <div class="book-card-footer">
+                                <a href="books_details.html" class="btn btn-primary">View Reviews (142)</a>
+                            </div>
+                        </div>
+                    </article>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>&copy; 2026 Book Haven &mdash; Crafted for Readers Everywhere.</p>
+    </footer>
+
+    <!-- JavaScript Files -->
+    <script src="js/main.js" defer></script>
+</body>
+</html>
